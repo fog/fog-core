@@ -1,3 +1,12 @@
+2.7.0 11/30/2026
+==========================================================
+
+- bump actions/checkout
+- convert to minitest/mock via gem
+- adjust required ruby versions and ruby ci
+- require excon 1.10 (addresses security vulnerabilities)
+- update readme to indicate non-EOL ruby target
+
 2.6.0 10/24/2024
 ==========================================================
 
